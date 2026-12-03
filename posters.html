@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Conference research posters presented by Ashley Manley." />
+  <title>Research Posters | Ashley Manley</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --surface-2: #eef3f8;
+      --text: #14213d;
+      --muted: #5f6b7a;
+      --line: #dfe6ee;
+      --accent: #2f6f7e;
+      --accent-dark: #1f5360;
+      --shadow: 0 14px 40px rgba(20, 33, 61, 0.08);
+      --radius: 18px;
+      --max: 1120px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      width: min(calc(100% - 40px), var(--max));
+      margin: 0 auto;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      background: rgba(247, 249, 252, 0.9);
+      border-bottom: 1px solid rgba(223, 230, 238, 0.9);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 68px;
+      gap: 24px;
+    }
+
+    .brand {
+      font-family: "Manrope", sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--accent-dark); }
+
+    h1, h2, h3 {
+      font-family: "Manrope", sans-serif;
+      margin-top: 0;
+      line-height: 1.12;
+    }
+
+    h1 {
+      margin-bottom: 14px;
+      font-size: clamp(2.7rem, 6vw, 5.2rem);
+      letter-spacing: -0.055em;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      font-weight: 700;
+      box-shadow: 0 5px 16px rgba(20, 33, 61, 0.05);
+    }
+
+    .btn.primary {
+      color: #fff;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      transition: 0.2s ease;
+    }
+
+    .footer {
+      margin-top: 30px;
+      padding: 36px 0 46px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+      .nav-links {
+        display: none;
+      }
+
+    .nav-links a[aria-current="page"] {
+      color: var(--accent-dark);
+      font-weight: 700;
+    }
+
+    main.wrap { padding: clamp(32px, 6vw, 72px) 0; }
+
+    .poster-list {
+      display: grid;
+      gap: 24px;
+      margin-top: 32px;
+    }
+
+    .poster {
+      padding: clamp(18px, 4vw, 32px);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .poster h2 {
+      margin-bottom: 12px;
+      font-size: clamp(1.2rem, 3vw, 1.65rem);
+    }
+
+    .poster-event, .pdf-status {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    .pdf-status { margin-bottom: 0; }
+
+    .poster-preview {
+      display: block;
+      width: 100%;
+      height: clamp(320px, 70vh, 760px);
+      margin-top: 20px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--surface-2);
+    }
+  </style>
+</head>
+
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="index.html">Ashley Manley</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="posters.html" aria-current="page">Posters</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Research Posters</h1>
+    <!-- Copy a poster article to add a presentation and update its data-pdf path. -->
+    <div class="poster-list">
+      <article class="poster" data-pdf="assets/posters/emotiv-brainvision-2026.pdf">
+        <p class="poster-event">Psychonomic Society · San Diego · 2026</p>
+        <h2>Wearable EEG Validation: EMOTIV vs. BrainVision</h2>
+        <p class="pdf-status">PDF preview unavailable.</p>
+      </article>
+
+      <article class="poster" data-pdf="assets/posters/ucmrt-validation-2024.pdf">
+        <p class="poster-event">Psychonomic Society · New York · 2024</p>
+        <h2>Validation of the University of California Matrix Reasoning Test Standard (UCMRTs) for Children and Adolescents</h2>
+        <p class="pdf-status">PDF preview unavailable.</p>
+      </article>
+
+      <article class="poster" data-pdf="assets/posters/audiovisual-stimulation-2023.pdf">
+        <p class="poster-event">Psychonomic Society · San Francisco · 2023</p>
+        <h2>Audio-Visual Stimulation During Eyes-Closed Rest in Older Adults to Increase Memory Recall</h2>
+        <p class="pdf-status">PDF preview unavailable.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <span>© 2026 Ashley Manley</span>
+      <span>Wearable Neurotechnology • EEG • Digital Health</span>
+    </div>
+  </footer>
+  <script>
+    async function addPdfPreview(poster) {
+      const pdf = poster.dataset.pdf;
+      try {
+        const response = await fetch(pdf, { method: 'HEAD' });
+        if (!response.ok || !response.headers.get('content-type')?.includes('application/pdf')) {
+          return;
+        }
+      } catch {
+        return;
+      }
+
+      const title = poster.querySelector('h2').textContent;
+      const actions = document.createElement('div');
+      actions.className = 'cta-row';
+
+      const open = document.createElement('a');
+      open.className = 'btn primary';
+      open.href = pdf;
+      open.target = '_blank';
+      open.rel = 'noopener';
+      open.textContent = 'Open PDF';
+      open.setAttribute('aria-label', `Open PDF in a new tab for ${title}`);
+
+      const download = document.createElement('a');
+      download.className = 'btn';
+      download.href = pdf;
+      download.download = '';
+      download.textContent = 'Download PDF';
+      download.setAttribute('aria-label', `Download PDF for ${title}`);
+      actions.append(open, download);
+
+      const preview = document.createElement('iframe');
+      preview.className = 'poster-preview';
+      preview.title = `PDF preview for ${title}`;
+      preview.loading = 'lazy';
+      preview.src = pdf;
+      poster.querySelector('.pdf-status').replaceWith(actions, preview);
+    }
+
+    document.querySelectorAll('.poster[data-pdf]').forEach(addPdfPreview);
+  </script>
+</body>
+</html>
